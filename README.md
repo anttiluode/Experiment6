@@ -4,6 +4,8 @@ Can a picture influence an explorer's next move without a conversation about the
 
 ## First memory results · 12 December 2026
 
+[What makes a frame personal?](results/frame.md) compares history, action preferences and the limits of the field analogy.
+
 After six exposures to the same new picture, Qwen’s immediate response still favored its own earlier photograph. **Aligned feedback beat all three shuffled controls on 10 of 10 scenes.** The two copies favored different actions in only one aligned scene.
 
 [Read the analysis, including the live run and limitations](results/2026-12-12.md) · [Inspect all 50 final measurements](results/round6.csv)
