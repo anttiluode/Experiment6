@@ -2,6 +2,12 @@
 
 Can a picture influence an explorer's next move without a conversation about the picture? The default session starts two explorers. Use --light to begin with one. This is a local research sandbox. Each explorer has separate state and shares a single frozen model with the other.
 
+## First memory results · 12 December 2026
+
+After six exposures to the same new picture, Qwen’s immediate response still favored its own earlier photograph. **Aligned feedback beat all three shuffled controls on 10 of 10 scenes.** The two copies favored different actions in only one aligned scene.
+
+[Read the analysis, including the live run and limitations](results/2026-12-12.md) · [Inspect all 50 final measurements](results/round6.csv)
+
 ## One-click test
 
 On Windows you can double-click **start.bat** after installation. Open [Field notes](http://127.0.0.1:7863) and click **Run memory test**. There is no need to wait for the explorers to build histories. When Finished appears click **Copy report for AI** and then **Return to live**. If the time limit pauses the worker, press Resume. Allow several minutes. Stopping a test keeps its partial results.
